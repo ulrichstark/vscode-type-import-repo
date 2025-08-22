@@ -1,0 +1,5 @@
+if (true) {
+    helloWorld();
+}
+
+helloWorld();
